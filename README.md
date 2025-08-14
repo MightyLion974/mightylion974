@@ -1,4 +1,4 @@
-## Hi there 👋
+[[## Hi there 👋
 
 <!--
 **MightyLion974/mightylion974** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+](https://yourusername.github.io/mighty-lion-website/)](https://yourusername.github.io/mighty-lion-website/)
